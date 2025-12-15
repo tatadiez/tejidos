@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Costos - Tramas Inventadas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Calculadora de Costos - Tramas Inventadas</h1>
+
+    <label>
+      Costo de materiales ($)
+      <input type="number" id="materiales">
+    </label>
+
+    <label>
+      Horas de trabajo
+      <input type="number" id="horas">
+    </label>
+
+    <label>
+      Precio por hora ($)
+      <input type="number" id="precioHora">
+    </label>
+
+    <label>
+      Costos extras ($)
+      <input type="number" id="extras" placeholder="Envío, packaging, publicidad…">
+    </label>
+
+    <label>
+      Margen de ganancia (%)
+      <input type="number" id="ganancia">
+    </label>
+
+    <button onclick="calcular()">Calcular</button>
+    <button class="secondary" onclick="limpiar()">Limpiar</button>
+
+    <div class="resultado" id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
